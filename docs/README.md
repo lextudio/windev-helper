@@ -30,4 +30,4 @@ Welcome to the WinDev Helper extension documentation. This folder contains detai
 - [Windows App Development CLI](https://learn.microsoft.com/windows/apps/package-and-deploy/desktop-app-sdk-cli/overview)
 - [Microsoft Store Developer CLI](https://learn.microsoft.com/windows/apps/publish/store-cli)
 - [VS Code Extension API](https://code.visualstudio.com/api)
-- [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
+- [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) (optional)

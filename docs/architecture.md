@@ -531,11 +531,14 @@ Custom debugger type:
 ```json
 {
   "extensionDependencies": [
-    "ms-dotnettools.csharp",
-    "ms-dotnettools.csdevkit"
+    "ms-dotnettools.csharp"
   ]
 }
 ```
+
+Note: `ms-dotnettools.csdevkit` (C# Dev Kit) is optional and not listed as a hard dependency. The extension supports optional runtime integration with C# Dev Kit features when available.
+
+The extension still contributes menus using `csharp.solutionExplorer.*` context keys (no runtime breakage). If you want deeper integration, we can add optional runtime detection for C# Dev Kit features so extra behaviors are enabled only when it's installed.
 
 ### External Tools
 

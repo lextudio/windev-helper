@@ -20,13 +20,13 @@ dotnet --version
 
 Download VS Code from [code.visualstudio.com](https://code.visualstudio.com).
 
-### 3. Required VS Code Extensions
+### 3. Recommended VS Code Extensions
 
-Install the following extensions:
+Install or enable the following extensions:
 
-- **C#** (`ms-dotnettools.csharp`)
-- **C# Dev Kit** (`ms-dotnettools.csdevkit`)
-- **WinDev Helper** (`windev-helper.windev-helper`)
+- **C#** (`ms-dotnettools.csharp`) (required)
+- **WinDev Helper** (`windev-helper.windev-helper`) (required)
+- **C# Dev Kit** (`ms-dotnettools.csdevkit`) (optional — provides Solution Explorer and additional tooling)
 
 ### 4. Windows App Development CLI
 

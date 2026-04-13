@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Preview](https://img.shields.io/badge/status-preview-orange)](https://marketplace.visualstudio.com/items?itemName=alvinashcraft.windev-helper)
 
-The **WinDev Helper** extension gives you the tools you need to build beautiful, performant, native Windows apps with WinUI 3 and the Windows App SDK. Built on top of the C# and C# Dev Kit extensions, it supercharges your .NET development with powerful IntelliSense, an intuitive Solution Explorer, package management, and more.
+The **WinDev Helper** extension gives you the tools you need to build beautiful, performant, native Windows apps with WinUI 3 and the Windows App SDK. Built on the C# extension and with optional integration for C# Dev Kit's Solution Explorer and tooling, it provides powerful IntelliSense, package management, and more.
 
 This extension leverages **winapp**, the Windows App Development CLI, to provide a seamless development experience for WinUI apps in VS Code.
 
@@ -84,9 +84,9 @@ On non-Windows platforms, the extension provides an HTML-based preview renderer 
 - Generate and manage AppxManifest.xml files
 - Open and edit your app manifest directly
 
-### 📚 C# Dev Kit Integration
+### 📚 C# Dev Kit Integration (Optional)
 
-- Leverage all features of C# Dev Kit including:
+- When available, the extension integrates with C# Dev Kit to provide:
   - Solution Explorer
   - Test Explorer
   - Code navigation and refactoring
@@ -94,12 +94,13 @@ On non-Windows platforms, the extension provides an HTML-based preview renderer 
 
 ## Requirements
 
-### Required Extensions
+### Recommended Extensions
 
-This extension requires the following VS Code extensions:
+Install or enable the following VS Code extensions:
 
-- [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
-- [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
+- [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp) (required)
+- [WinDev Helper](https://marketplace.visualstudio.com/items?itemName=alvinashcraft.windev-helper) (required)
+- [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) (optional — provides Solution Explorer and additional tooling)
 
 ### Required Tools
 
